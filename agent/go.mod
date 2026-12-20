@@ -1,6 +1,6 @@
 module github.com/breeze-rmm/agent
 
-go 1.25.10
+go 1.26.0
 
 require (
 	cloud.google.com/go/storage v1.64.0
@@ -27,7 +27,7 @@ require (
 	github.com/spf13/cobra v1.10.2
 	github.com/spf13/viper v1.21.0
 	github.com/y9o/go-openh264 v0.2.0
-	golang.org/x/mod v0.38.0
+	golang.org/x/mod v0.44.0
 	golang.org/x/net v0.57.0
 	golang.org/x/sys v0.47.0
 	golang.org/x/text v0.40.0

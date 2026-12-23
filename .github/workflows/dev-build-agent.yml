@@ -164,7 +164,7 @@ jobs:
           fi
 
       - name: Setup Go without shared caches
-        uses: actions/setup-go@b7ad1dad31e06c5925ef5d2fc7ad053ef454303e # v7
+        uses: actions/setup-go@d8cbb8045d7f43706b9177cceb36c1f91a6644d5 # v7
         with:
           go-version: ${{ env.GO_VERSION }}
           cache: false
@@ -266,7 +266,7 @@ jobs:
           )
 
       - name: Upload immutable unsigned artifact
-        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: unsigned-breeze-agent-${{ matrix.arch }}-${{ needs.resolve.outputs.source_sha }}
           path: ${{ runner.temp }}/unsigned-artifact/
@@ -292,7 +292,7 @@ jobs:
       matrix: ${{ fromJSON(needs.resolve.outputs.matrix) }}
     steps:
       - name: Download exact unsigned artifact
-        uses: actions/download-artifact@3e5f45b2cfb9172054b4087a40e8e0b5a5461e7c # v8
+        uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8
         with:
           name: unsigned-breeze-agent-${{ matrix.arch }}-${{ needs.resolve.outputs.source_sha }}
           path: ${{ runner.temp }}/unsigned-artifact
@@ -615,7 +615,7 @@ jobs:
 
       - name: Upload immutable signed artifact
         if: steps.verify.outputs.verified == 'true'
-        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7
+        uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7
         with:
           name: signed-breeze-agent-${{ matrix.arch }}-${{ needs.resolve.outputs.source_sha }}
           path: |
